@@ -7,7 +7,7 @@ Two separate models, both exterior only. Files are in millimetres and already li
 | `stl/nightfall/` | CX-7 NIGHTFALL display model, 1:80, with desk stand | 178 × 210 × 26 mm |
 | `stl/sunrise/` | PROJECT SUNRISE clip-on shell for the original DJI Neo (not the Neo 2) | 164 × 210 × 26 mm |
 
-Everything fits a 220 × 220 mm bed. Weights and times are PrusaSlicer estimates for PLA and a 0.4 mm nozzle;
+Everything in these two folders fits a 220 × 220 mm bed. Weights and times are PrusaSlicer estimates for PLA and a 0.4 mm nozzle;
 nothing here has been test-printed or test-flown yet.
 
 ## Nightfall
@@ -22,7 +22,8 @@ nothing here has been test-printed or test-flown yet.
 Settings: `profile-display.ini` (0.16 mm layers, 3 walls, 12 % infill).
 
 Push four 4 mm pieces of 1.75 mm filament into the holes, glue the halves together, and drop the model on the stand.
-For a bigger one, scale all parts equally: 111 % is 1:72 and needs a 256 mm bed.
+`stl/nightfall_1-72/` is the same model at 1:72 (197 × 233 × 28 mm) for a 256 mm bed: 110 g in all with the stand. Use it as
+one set; its halves do not fit the 1:80 ones.
 
 ## Sunrise
 
@@ -71,6 +72,27 @@ Checked by the build on every run, against the sizes in `sunrise.fit.json`:
 First flights: over grass, hover at knee height for a minute, then land and check that every clip is tight and no
 propeller has touched. Stop if it drifts, vibrates or warns about the motors. Keep it away from people, and check your
 local drone rules: they can treat a modified drone differently.
+
+## Elegoo Centauri Carbon 2 Combo
+
+256 × 256 × 256 mm bed, four-colour CANVAS feeder. Start from ElegooSlicer's own 0.4 mm nozzle and PLA or PETG presets
+(speeds, temperatures) and change only these:
+
+| | Layer | Walls | Top / bottom layers | Infill | Supports | Brim | Filament |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Nightfall halves, stand | 0.16 mm | 3 | 5 / 4 | 12 % gyroid | off | 4 mm | PLA |
+| Sunrise shell | 0.2 mm | 2 | 3 / 2 | 5 % gyroid | off | 4 mm | PLA |
+| Sunrise fit gauge | 0.2 mm | 2 | 3 / 2 | any | off | none | PLA |
+| Sunrise clips | 0.2 mm | 4 | 3 / 2 | 100 % | off | 4 mm | PETG |
+
+- **Which Nightfall:** the 1:72 set. It leaves about 11 mm of bed each side, so centre it and keep the brim at 4 mm.
+- **Orange tail tips:** add one filament change at 17.6 mm on the sliced preview's layer slider. One change means almost no
+  purge waste; painting colours elsewhere on the shell would add many changes.
+- **No carbon-fibre filament on Sunrise,** although this printer can run it: carbon can block the drone's radio and GPS.
+- **Weigh the finished shell.** Aim for 35 g or less with its clips; if it is heavier, lower infill first.
+- Print the clips by themselves, not in the same job as PLA parts.
+
+The weights above come from PrusaSlicer. Expect shorter times on this printer; go by ElegooSlicer's own estimate.
 
 ## Rebuild
 

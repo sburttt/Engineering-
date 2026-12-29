@@ -11,7 +11,8 @@ import { CS, M, type Solid, type V2, type V3, check, dims, exportPart, finish, g
 
 const SCALE = Number(process.env.SCALE ?? 80); // 1:80
 const K = 1000 / SCALE; // mm per metre
-const OUT = 'print/stl/nightfall';
+const BED = SCALE >= 80 ? 220 : 256;
+const OUT = SCALE === 80 ? 'print/stl/nightfall' : `print/stl/nightfall_1-${SCALE}`;
 
 const EDGE = 0.5; // half-thickness left at the knife edges, mm
 const GROOVE = 0.4; // panel-line depth, mm
@@ -177,10 +178,10 @@ function stand(): Solid {
 const st = stand();
 
 const onBed = (s: Solid) => s.translate([0, 0, -s.boundingBox().min[2]]);
-exportPart(`${OUT}/nightfall_top_half.stl`, onBed(top));
-exportPart(`${OUT}/nightfall_bottom_half.stl`, onBed(bot));
-exportPart(`${OUT}/nightfall_one_piece.stl`, onBed(model));
-exportPart(`${OUT}/nightfall_stand.stl`, onBed(st));
+exportPart(`${OUT}/nightfall_top_half.stl`, onBed(top), BED);
+exportPart(`${OUT}/nightfall_bottom_half.stl`, onBed(bot), BED);
+exportPart(`${OUT}/nightfall_one_piece.stl`, onBed(model), BED);
+exportPart(`${OUT}/nightfall_stand.stl`, onBed(st), BED);
 
 const [l, w, h] = dims(model);
 check(Math.abs(l - (NOSE_X - TAIL_X) * K) < 0.6, `length ${l.toFixed(1)} mm = ${(NOSE_X - TAIL_X).toFixed(1)} m at 1:${SCALE}`);
@@ -193,7 +194,7 @@ console.log(`model ${l.toFixed(1)} x ${w.toFixed(1)} x ${h.toFixed(1)} mm, solid
 
 /* ---------- assembled scene for the renders (not for printing) ---------- */
 const place = (s: Solid) => s.translate([-SOCK.x, 0, -belly]).rotate([BANK, -PITCH, 0]).translate([-4, 0, H + 0.65]);
-writeStl('print/.cache/nightfall_on_stand.stl', place(model));
-writeStl('print/.cache/nightfall_stand.stl', st);
-writeStl('print/.cache/nightfall_flat.stl', model);
+if (SCALE === 80) writeStl('print/.cache/nightfall_on_stand.stl', place(model));
+if (SCALE === 80) writeStl('print/.cache/nightfall_stand.stl', st);
+if (SCALE === 80) writeStl('print/.cache/nightfall_flat.stl', model);
 finish();
