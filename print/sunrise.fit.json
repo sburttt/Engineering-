@@ -1,0 +1,11 @@
+{
+  "note": "Everything Sunrise needs to know about the drone, in mm. Only the first two are published by DJI; measure the rest and rebuild.",
+  "overallWidth": 157,
+  "overallLength": 130,
+  "ringOuterDiameter": 60,
+  "ringSpacingFrontToBack": 62,
+  "ringCentreForwardOfMiddle": -2,
+  "propDiameter": 50.8,
+  "bodyRiseAboveRings": 8,
+  "clipGrips": [8, 10, 12, 14, 16, 18, 20]
+}

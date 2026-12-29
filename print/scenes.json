@@ -1,0 +1,589 @@
+{
+ "materials": {
+  "graphite": {
+   "color": [
+    0.032,
+    0.036,
+    0.045
+   ],
+   "rough": 0.42
+  },
+  "night": {
+   "color": [
+    0.045,
+    0.052,
+    0.064
+   ],
+   "rough": 0.36,
+   "smooth": 32
+  },
+  "stand": {
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "rough": 0.5
+  },
+  "orange": {
+   "color": [
+    0.9,
+    0.19,
+    0.015
+   ],
+   "rough": 0.45
+  },
+  "drone": {
+   "color": [
+    0.6,
+    0.61,
+    0.62
+   ],
+   "rough": 0.45,
+   "smooth": 35
+  },
+  "prop": {
+   "color": [
+    0.12,
+    0.12,
+    0.13
+   ],
+   "rough": 0.4
+  },
+  "lens": {
+   "color": [
+    0.008,
+    0.008,
+    0.01
+   ],
+   "rough": 0.1,
+   "smooth": 35
+  },
+  "plate": {
+   "color": [
+    0.02,
+    0.021,
+    0.024
+   ],
+   "rough": 0.7
+  }
+ },
+ "scenes": {
+  "nightfall_hero": {
+   "parts": [
+    {
+     "stl": ".cache/nightfall_on_stand.stl",
+     "mat": "night"
+    },
+    {
+     "stl": ".cache/nightfall_stand.stl",
+     "mat": "stand"
+    }
+   ],
+   "cam": [
+    430,
+    320,
+    235
+   ],
+   "target": [
+    0,
+    8,
+    48
+   ],
+   "lens": 78,
+   "light": 0.85,
+   "bg": [
+    0.36,
+    0.42,
+    0.5
+   ],
+   "sky": [
+    0.55,
+    0.68,
+    0.9
+   ],
+   "key": [
+    0.92,
+    0.96,
+    1
+   ],
+   "rim": [
+    0.75,
+    0.86,
+    1
+   ]
+  },
+  "nightfall_rear": {
+   "parts": [
+    {
+     "stl": ".cache/nightfall_on_stand.stl",
+     "mat": "night"
+    },
+    {
+     "stl": ".cache/nightfall_stand.stl",
+     "mat": "stand"
+    }
+   ],
+   "cam": [
+    -330,
+    330,
+    250
+   ],
+   "target": [
+    -5,
+    0,
+    52
+   ],
+   "lens": 78,
+   "light": 0.85,
+   "bg": [
+    0.36,
+    0.42,
+    0.5
+   ],
+   "sky": [
+    0.55,
+    0.68,
+    0.9
+   ],
+   "key": [
+    0.92,
+    0.96,
+    1
+   ],
+   "rim": [
+    0.75,
+    0.86,
+    1
+   ]
+  },
+  "nightfall_parts": {
+   "parts": [
+    {
+     "stl": "stl/nightfall/nightfall_top_half.stl",
+     "mat": "night",
+     "loc": [
+      0,
+      118,
+      0
+     ]
+    },
+    {
+     "stl": "stl/nightfall/nightfall_bottom_half.stl",
+     "mat": "night",
+     "loc": [
+      0,
+      -118,
+      0
+     ]
+    },
+    {
+     "stl": "stl/nightfall/nightfall_stand.stl",
+     "mat": "stand",
+     "loc": [
+      -120,
+      0,
+      0
+     ],
+     "rot": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "cam": [
+    560,
+    0,
+    640
+   ],
+   "target": [
+    -28,
+    0,
+    0
+   ],
+   "lens": 62,
+   "light": 0.85,
+   "bg": [
+    0.36,
+    0.42,
+    0.5
+   ],
+   "sky": [
+    0.55,
+    0.68,
+    0.9
+   ],
+   "key": [
+    0.92,
+    0.96,
+    1
+   ],
+   "rim": [
+    0.75,
+    0.86,
+    1
+   ]
+  },
+  "sunrise_hero": {
+   "parts": [
+    {
+     "stl": ".cache/sunrise_shell.stl",
+     "mat": "graphite",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_tips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_clips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_body.stl",
+     "mat": "drone",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_props.stl",
+     "mat": "prop",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_camera.stl",
+     "mat": "lens",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    }
+   ],
+   "cam": [
+    430,
+    -305,
+    220
+   ],
+   "target": [
+    -6,
+    -4,
+    28
+   ],
+   "lens": 80,
+   "light": 0.82,
+   "bg": [
+    0.66,
+    0.43,
+    0.3
+   ],
+   "sky": [
+    0.95,
+    0.8,
+    0.7
+   ],
+   "key": [
+    1,
+    0.92,
+    0.84
+   ],
+   "rim": [
+    1,
+    0.66,
+    0.42
+   ]
+  },
+  "sunrise_rear": {
+   "parts": [
+    {
+     "stl": ".cache/sunrise_shell.stl",
+     "mat": "graphite",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_tips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_clips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_body.stl",
+     "mat": "drone",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_props.stl",
+     "mat": "prop",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_camera.stl",
+     "mat": "lens",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    }
+   ],
+   "cam": [
+    -400,
+    -300,
+    235
+   ],
+   "target": [
+    -14,
+    -4,
+    26
+   ],
+   "lens": 80,
+   "light": 0.82,
+   "bg": [
+    0.66,
+    0.43,
+    0.3
+   ],
+   "sky": [
+    0.95,
+    0.8,
+    0.7
+   ],
+   "key": [
+    1,
+    0.92,
+    0.84
+   ],
+   "rim": [
+    1,
+    0.66,
+    0.42
+   ]
+  },
+  "sunrise_top": {
+   "parts": [
+    {
+     "stl": ".cache/sunrise_shell.stl",
+     "mat": "graphite",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_tips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_clips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_body.stl",
+     "mat": "drone",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_props.stl",
+     "mat": "prop",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_camera.stl",
+     "mat": "lens",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    }
+   ],
+   "cam": [
+    -4,
+    0,
+    720
+   ],
+   "target": [
+    -10,
+    0,
+    30
+   ],
+   "lens": 85,
+   "light": 0.82,
+   "bg": [
+    0.66,
+    0.43,
+    0.3
+   ],
+   "sky": [
+    0.95,
+    0.8,
+    0.7
+   ],
+   "key": [
+    1,
+    0.92,
+    0.84
+   ],
+   "rim": [
+    1,
+    0.66,
+    0.42
+   ]
+  },
+  "sunrise_snap_on": {
+   "parts": [
+    {
+     "stl": ".cache/sunrise_shell.stl",
+     "mat": "graphite",
+     "loc": [
+      0,
+      0,
+      92
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_tips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      92
+     ]
+    },
+    {
+     "stl": ".cache/sunrise_clips.stl",
+     "mat": "orange",
+     "loc": [
+      0,
+      0,
+      140
+     ]
+    },
+    {
+     "stl": ".cache/neo_body.stl",
+     "mat": "drone",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_props.stl",
+     "mat": "prop",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "stl": ".cache/neo_camera.stl",
+     "mat": "lens",
+     "loc": [
+      0,
+      0,
+      30
+     ]
+    }
+   ],
+   "cam": [
+    430,
+    -320,
+    235
+   ],
+   "target": [
+    -4,
+    0,
+    84
+   ],
+   "lens": 66,
+   "light": 0.82,
+   "bg": [
+    0.66,
+    0.43,
+    0.3
+   ],
+   "sky": [
+    0.95,
+    0.8,
+    0.7
+   ],
+   "key": [
+    1,
+    0.92,
+    0.84
+   ],
+   "rim": [
+    1,
+    0.66,
+    0.42
+   ]
+  }
+ }
+}

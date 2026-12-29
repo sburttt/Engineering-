@@ -86,6 +86,11 @@ node scripts/export-reel.mjs --at 2,9,23 --out reel/frames     # stills
 The exporter opens `?reel&export`, which stops the render loop; `__nightfall.step(t)` renders exactly
 one frame per timestep.
 
+## 3D-print models
+
+`print/` holds a printable Nightfall display model (1:80, built from the same surface functions) and Project Sunrise,
+a clip-on cosmetic shell for the DJI Neo. Print files, settings and fitting steps: [print/README.md](print/README.md).
+
 ## Where things live
 
 - Entry point: `src/main.tsx` → `src/app/App.tsx`

@@ -5,3 +5,4 @@ artifact
 *.log
 .DS_Store
 e2e-shots
+print/.cache
